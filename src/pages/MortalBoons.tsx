@@ -633,7 +633,7 @@ export const MortalBoons = () => {
             <DownloadLinks
               curseforgeUrl="https://www.curseforge.com/minecraft/mc-mods/mortal-boons"
               modrinthUrl="https://modrinth.com/mod/mortal-boons"
-              discordUrl="https://discord.gg/cpRzXtSaSr"
+              discordUrl="https://discord.gg/6CZphxFYpW"
             />
           </div>
         </div>

@@ -4,7 +4,7 @@ import { VerticalTabNav } from '../components/VerticalTabNav'
 
 const CURSEFORGE_URL = 'https://www.curseforge.com/minecraft/mc-mods/player-abilities'
 const MODRINTH_URL = 'https://modrinth.com/mod/player-abilities'
-const DISCORD_URL = 'https://discord.gg/cpRzXtSaSr'
+const DISCORD_URL = 'https://discord.gg/6CZphxFYpW'
 
 const IMG = {
   title: '/player-abilities/title.png',
